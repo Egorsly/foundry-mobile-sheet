@@ -1,0 +1,34 @@
+{
+  "id": "mobile-sheet",
+  "title": "Мобильный лист персонажа (v14)",
+  "description": "Публикует листы персонажей D&D 5e в мобильное приложение (PWA) с аккаунтами. Лист доступен с телефона, даже когда запущен другой мир.",
+  "version": "1.0.3",
+  "authors": [
+    {
+      "name": "Егор"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.371",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.1.2",
+          "maximum": "6.1.99"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "socket": true
+}

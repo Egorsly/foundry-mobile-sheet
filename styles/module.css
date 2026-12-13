@@ -1,0 +1,13 @@
+.mobile-sheet-dialog { display: flex; flex-direction: column; gap: 6px; padding-bottom: 6px; }
+.mobile-sheet-dialog label { font-weight: bold; margin-top: 6px; }
+.mobile-sheet-dialog .ms-row { display: flex; gap: 6px; align-items: center; }
+.mobile-sheet-dialog .ms-row input { flex: 1; }
+.mobile-sheet-dialog .ms-row button { flex: 0 0 auto; width: auto; padding: 0 10px; white-space: nowrap; }
+.mobile-sheet-dialog .ms-code { font-family: monospace; letter-spacing: 1px; text-transform: uppercase; }
+.mobile-sheet-dialog .hint { font-size: 12px; opacity: .75; margin: 0; }
+.mobile-sheet-dialog .ms-status { margin: 0 0 4px; padding: 6px 8px; border-radius: 4px; }
+.mobile-sheet-dialog .ms-status.on { background: rgba(60, 160, 90, .18); }
+.mobile-sheet-dialog .ms-status.off { background: rgba(120, 120, 120, .15); }
+.mobile-sheet-dialog .ms-actions { display: flex; gap: 6px; margin-top: 10px; }
+.mobile-sheet-dialog .ms-actions button { font-size: 12px; }
+.mobile-sheet-dialog .ms-actions .danger { color: #b33; }
